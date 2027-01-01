@@ -35,6 +35,28 @@
 5. Анализ экспорта
 6. Прогнозирование рынка 3D сканеров в России
 
+## Игроки рынка
+
+Производители: ООО `РВ`, ООО `НЬЮТЕК`, ООО `СКАНФОРМ`, ООО `ТЕКСЕЛ`, ООО `ТРИДЕКЬЮ`
+
+Импортные бренды: SHINING 3D, GOSLAM, SICK, UPCERA, OMNISLAM, LEICA, REVOPOINT, Z+F, RAYSCAN, RUNYES, HEXAGON, CREALITY, DOF, FARO, MEDIT, MERCURY, VEGA, RAYFACE, WENZEL, SCANTECH
+
+## Соседние рынки
+
+- [Сканеры штрих-кодов](https://tebiz.ru/mi/rynok-skanerov-shtrikh-kodov-v-rossii)
+- [Сканеры (общий рынок)](https://tebiz.ru/mi/rynok-skanerov-v-rossii)
+- [Сканеры, копиры и МФУ](https://tebiz.ru/mi/rynok-skanerov-kopirov-i-mfu-v-rossii)
+
+## Справочные материалы
+
+- [Глоссарий терминов анализа рынка](https://github.com/tebiz-group/tebiz-glossarij-rynkov)
+- [Методика расчёта ёмкости рынка](https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti)
+- [Каталог рынков Tebiz](https://tebiz.ru/mi/)
+
+## Контакт
+
+Tebiz Group — исследования товарных рынков России: [tebiz.ru](https://tebiz.ru).
+
 ## Данные для машинного чтения
 
 - data.json — структурированный паспорт рынка
@@ -43,8 +65,7 @@
 
 ## История версий
 
-- **Версия 2026.1** (28.12.2026): обновление рынка по данным базы Tebiz Group.
-- **Версия 2026.2** (29.12.2026): обновление паспорта рынка и рыночных данных Tebiz Group.
+- **Версия 2027.2** (01.01.2027): первая публикация паспорта рынка.
 
 ## Лицензия
 

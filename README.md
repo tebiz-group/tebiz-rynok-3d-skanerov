@@ -9,10 +9,7 @@
 - Стадия рынка: Волатильный
 - Тренд импорта: растёт
 - Прогноз: Умеренно позитивный прогноз
-- Период исследования: по 2026 год включительно; прогноз до 2036 года
-- Объём отчёта: 125 стр.
 - Актуальность данных: Декабрь 2026 г.
-- Стоимость: 109 800 ₽
 - Коды ТН ВЭД: 901510, 901540, 901580, 903149, 903180
 
 ## Тренды рынка
@@ -51,7 +48,13 @@
 
 - [Глоссарий терминов анализа рынка](https://github.com/tebiz-group/tebiz-glossarij-rynkov)
 - [Методика расчёта ёмкости рынка](https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti)
-- [Каталог рынков Tebiz](https://tebiz.ru/mi/)
+- [Как посчитать ёмкость рынка](https://github.com/tebiz-group/tebiz-kak-poschitat-emkost)
+- [Классификатор рынков](https://github.com/tebiz-group/tebiz-klassifikator-rynkov)
+- [Каталог рынков Tebiz на GitHub](https://github.com/tebiz-group/tebiz-market-catalog)
+- [Структура отчёта о рынке](https://github.com/tebiz-group/tebiz-report-template)
+- [Каталог рынков на tebiz.ru](https://tebiz.ru/mi/)
+- [Глоссарий на tebiz.ru](https://tebiz.ru/glossarij-rynka)
+- [Ёмкость рынка — разбор](https://tebiz.ru/emkost-rynka)
 
 ## Контакт
 
@@ -65,7 +68,7 @@ Tebiz Group — исследования товарных рынков Росс�
 
 ## История версий
 
-- **Версия 2027.2** (01.01.2027): первая публикация паспорта рынка.
+- **Версия 2027.3** (02.01.2027): первая публикация паспорта рынка.
 
 ## Лицензия
 
